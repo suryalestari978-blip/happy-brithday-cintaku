@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ucapan Selamat Ulang Tahun</title>
+
+<!-- FONT -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+body{
+    overflow:hidden;
+    background:#ffdce8;
+}
+
+/* =========================
+   HALAMAN
+========================= */
+.page{
+    width:100%;
+    height:100vh;
+    position:absolute;
+    top:0;
+    left:0;
+}
+
+/* =========================
+   HALAMAN PERTAMA
+========================= */
+.home{
+    background:linear-gradient(135deg,#ffd6e7,#ffe6f0);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    position:relative;
+}
+
+/* CONTAINER */
+.home-container{
+    width:90%;
+    max-width:500px;
+    text-align:center;
+    position:relative;
+    z-index:2;
+}
+
+/* JUDUL */
+.title{
+    font-size:60px;
+    font-weight:700;
+    line-height:75px;
+    color:#ff4f9a;
+    text-shadow:
+    3px 3px 0 white,
+    6px 6px 10px rgba(0,0,0,0.15);
+    margin-bottom:20px;
+}
+
+/* SUBTITLE */
+.subtitle{
+    background:#ffd166;
+    display:inline-block;
+    padding:15px 25px;
+    border-radius:20px;
+    font-size:20px;
+    color:#7a4b00;
+    margin-bottom:35px;
+    box-shadow:0 8px 15px rgba(0,0,0,0.1);
+}
+
+/* GAMBAR */
+.cat{
+    width:250px;
+    animation:naikTurun 3s ease-in-out infinite;
+}
+
+/* TOMBOL */
+.menu-btn{
+    margin-top:25px;
+    padding:16px 40px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,#ff4f9a,#ff6fb5);
+    color:white;
+    font-size:26px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+.menu-btn:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   BALON MELAYANG
+========================= */
+.balloon{
+    position:absolute;
+    bottom:-200px;
+    border-radius:50%;
+    opacity:0.9;
+    animation:float linear infinite;
+}
+
+/* TALI BALON */
+.balloon::before{
+    content:'';
+    position:absolute;
+    width:2px;
+    height:90px;
+    background:#777;
+    top:100%;
+    left:50%;
+}
+
+/* BALON 1 */
+.balloon1{
+    width:90px;
+    height:110px;
+    background:#ff7eb6;
+    left:5%;
+    animation-duration:13s;
+}
+
+/* BALON 2 */
+.balloon2{
+    width:70px;
+    height:90px;
+    background:#8ecae6;
+    left:25%;
+    animation-duration:10s;
+}
+
+/* BALON 3 */
+.balloon3{
+    width:80px;
+    height:100px;
+    background:#ffd166;
+    left:45%;
+    animation-duration:12s;
+}
+
+/* BALON 4 */
+.balloon4{
+    width:90px;
+    height:110px;
+    background:#c77dff;
+    left:70%;
+    animation-duration:14s;
+}
+
+/* BALON 5 */
+.balloon5{
+    width:75px;
+    height:95px;
+    background:#69db7c;
+    left:88%;
+    animation-duration:11s;
+}
+
+/* =========================
+   HALAMAN KEDUA
+========================= */
+.message-page{
+    display:none;
+    overflow-y:auto;
+    background:#ffe6f0;
+    padding:20px;
+}
+
+/* BOX UCAPAN */
+.message-box{
+    width:100%;
+    max-width:650px;
+    margin:auto;
+    background:white;
+    border-radius:30px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+    position:relative;
+}
+
+/* JUDUL */
+.message-title{
+    text-align:center;
+    font-size:45px;
+    color:#ff4f9a;
+    margin-bottom:25px;
+}
+
+/* PARAGRAF */
+.message-box p{
+    font-size:20px;
+    line-height:40px;
+    color:#444;
+    margin-bottom:25px;
+    text-align:justify;
+}
+
+/* HAPPY */
+.happy{
+    text-align:center;
+    font-size:40px;
+    color:#ff4f9a;
+    font-weight:bold;
+    margin-top:40px;
+}
+
+/* =========================
+   ANIMASI
+========================= */
+
+/* BALON */
+@keyframes float{
+
+    0%{
+        transform:translateY(0) rotate(0deg);
+    }
+
+    100%{
+        transform:translateY(-130vh) rotate(10deg);
+    }
+
+}
+
+/* GAMBAR */
+@keyframes naikTurun{
+
+    0%,100%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-15px);
+    }
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media(max-width:768px){
+
+    .title{
+        font-size:45px;
+        line-height:60px;
+    }
+
+    .subtitle{
+        font-size:18px;
+    }
+
+    .cat{
+        width:210px;
+    }
+
+    .menu-btn{
+        font-size:22px;
+        padding:15px 35px;
+    }
+
+    .message-title{
+        font-size:35px;
+    }
+
+    .message-box p{
+        font-size:17px;
+        line-height:33px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     BALON MELAYANG
+========================= -->
+<div class="balloon balloon1"></div>
+<div class="balloon balloon2"></div>
+<div class="balloon balloon3"></div>
+<div class="balloon balloon4"></div>
+<div class="balloon balloon5"></div>
+
+<!-- =========================
+     HALAMAN PERTAMA
+========================= -->
+<section class="page home">
+
+    <div class="home-container">
+
+        <h1 class="title">
+            Selamat <br>
+            Ulang Tahun 🎉
+        </h1>
+
+        <div class="subtitle">
+            Semoga harimu penuh kebahagiaan ✨
+        </div>
+
+        <!-- GAMBAR -->
+        <img
+        class="cat"
+        src="https://cdn-icons-png.flaticon.com/512/3468/3468377.png">
+
+        <br>
+
+        <!-- TOMBOL -->
+        <button class="menu-btn" onclick="bukaUcapan()">
+            Klik Menu 🎁
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     HALAMAN KEDUA
+========================= -->
+<section class="page message-page" id="halaman2">
+
+    <div class="message-box">
+
+        <h1 class="message-title">
+            💌 Untuk Kamu 💌
+        </h1>
+
+        <p>
+            Selamat ulang tahun Galang Ferdiansyah 🎂✨
+            Semoga di umur yang baru ini,
+            semua hal baik selalu datang menghampirimu.
+            Semoga kebahagiaan selalu menyertaimu
+            dalam setiap langkah kehidupanmu 🌸
+        </p>
+
+        <p>
+            Hari ini adalah hari spesial,
+            karena seseorang yang hebat,
+            baik, kuat, dan penuh semangat
+            sedang bertambah usia 💖
+        </p>
+
+        <p>
+            Makasih Galang udah hadir di dunia ini.
+            Sekarang udah masuk 18 tahun aja.
+            Aku selalu ingat semua kebaikanmu 💕
+        </p>
+
+        <p>
+            Jangan pernah menyerah dengan keadaan,
+            karena kamu adalah orang yang luar biasa sayang.
+            Kamu mampu melewati semua kesulitan,
+            rintangan, dan cobaan hidupmu 💪✨
+        </p>
+
+        <p>
+            Tetap jadi Galang yang baik,
+            ceria, lucu, dan selalu membawa kebahagiaan
+            untuk orang-orang di sekitarmu 🎈
+        </p>
+
+        <p>
+            Semoga kesehatan selalu diberikan,
+            rezekimu semakin lancar,
+            dan hidupmu dipenuhi banyak kebahagiaan 🌷
+        </p>
+
+        <p>
+            Terima kasih karena sudah hadir di dunia ini.
+            Kehadiranmu sangat berarti dan membawa warna
+            yang indah bagi banyak orang 💕
+        </p>
+
+        <p>
+            Semoga di hari ulang tahun ini,
+            kamu mendapatkan banyak kejutan manis,
+            tawa bahagia,
+            dan kenangan indah yang tidak terlupakan 🎊
+        </p>
+
+        <p>
+            Jangan lupa untuk selalu tersenyum,
+            karena senyummu sangat berharga ✨
+        </p>
+
+        <p>
+            Sekali lagi...
+            Selamat ulang tahun Sayangku 🥳💖
+            Semoga panjang umur,
+            sehat selalu,
+            dan bahagia selamanya ✨
+        </p>
+
+        <!-- HAPPY -->
+        <div class="happy">
+            🎂 HAPPY BIRTHDAY GALANG FERDIANSYAH 🎂
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     AUDIO
+========================= -->
+
+<!--
+   LINK LAGU SUDAH LANGSUNG TERPASANG
+-->
+
+<audio id="lagu" loop>
+
+    <!-- REFF LAGU LILIN KECIL -->
+    <source src="https://files.catbox.moe/6r0c4m.mp3" type="audio/mp3">
+
+</audio>
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+<script>
+
+/* BUKA HALAMAN 2 + OTOMATIS PLAY MUSIK */
+function bukaUcapan(){
+
+    // sembunyikan halaman pertama
+    document.querySelector(".home").style.display = "none";
+
+    // tampilkan halaman kedua
+    document.getElementById("halaman2").style.display = "block";
+
+    // otomatis putar lagu
+    let lagu = document.getElementById("lagu");
+
+    lagu.play();
+
+}
+
+</script>
+
+</body>
+</html>
